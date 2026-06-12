@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">🌱 Agro Forte</div>
+
+        <ul class="nav-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+
+        <div class="menu-btn">☰</div>
+    </nav>
+</header>
+
+<section id="inicio" class="hero">
+    <div class="hero-content">
+        <h1>Agro Forte</h1>
+        <p>Inovação, produtividade e tecnologia para o campo.</p>
+        <button onclick="saibaMais()">Saiba Mais</button>
+    </div>
+</section>
+
+<section id="sobre" class="section">
+    <h2>Sobre Nós</h2>
+    <p>
+        A Agro Forte oferece soluções agrícolas modernas para aumentar a
+        produtividade e garantir sustentabilidade no agronegócio.
+    </p>
+</section>
+
+<section id="servicos" class="section">
+    <h2>Nossos Serviços</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🌾 Consultoria</h3>
+            <p>Planejamento agrícola especializado.</p>
+        </div>
+
+        <div class="card">
+            <h3>🚜 Tecnologia Rural</h3>
+            <p>Soluções inteligentes para sua produção.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌱 Fertilidade do Solo</h3>
+            <p>Análises completas e recomendações.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contato" class="section contato">
+    <h2>Contato</h2>
+
+    <form id="formContato">
+        <input type="text" id="nome" placeholder="Seu nome" required>
+
+        <input type="email" id="email" placeholder="Seu e-mail" required>
+
+        <textarea id="mensagem" placeholder="Sua mensagem" required></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+    <p id="resultado"></p>
+</section>
+
+<footer>
+    <p>© 2026 Agro Forte - Todos os direitos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
